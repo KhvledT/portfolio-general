@@ -1,0 +1,256 @@
+export const fakeData = {
+  en: {
+    heroTitle: 'Showcase your work with a clean, flexible portfolio',
+    heroSubtitle: 'A modern one-page template that adapts to any profession.',
+    heroCta: 'View Projects',
+    heroImage: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop',
+    aboutImage: 'https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=900&auto=format&fit=crop',
+    aboutTitle: 'About',
+    aboutBody: 'A short introduction, your background, and the value you bring. Replace this text to reflect your own story.',
+    servicesTitle: 'What I Offer',
+    services: [
+      { title: 'Design', desc: 'Clear, accessible interfaces and visual systems.' },
+      { title: 'Development', desc: 'Fast, responsive, and maintainable websites/apps.' },
+      { title: 'Branding', desc: 'Cohesive identity and practical guidelines.' },
+      { title: 'Consulting', desc: 'Pragmatic guidance, strategy, and best practices.' },
+    ],
+    infoTitle: 'Built to fit any portfolio',
+    infoBody: 'Swap copy and images to suit designers, developers, photographers, agencies, freelancers, and more.',
+    projectsTitle: 'Selected Work',
+    projects: [
+      { title: 'Project Alpha', tag: 'Design', desc: 'A clean, conversion-focused interface.', image: 'https://picsum.photos/id/1015/800/600' },
+      { title: 'Project Beta', tag: 'Web', desc: 'A smooth and responsive website.', image: 'https://picsum.photos/id/1027/800/600' },
+      { title: 'Brand System', tag: 'Identity', desc: 'Logo, typography, and color guidelines.', image: 'https://picsum.photos/id/1035/800/600' },
+      { title: 'E-commerce Experience', tag: 'Web App', desc: 'Frictionless browsing and checkout.', image: 'https://picsum.photos/id/1041/800/600' },
+      { title: 'Analytics Dashboard', tag: 'Dashboard', desc: 'Insightful data visualizations.', image: 'https://picsum.photos/id/1050/800/600' },
+      { title: 'Mobile Concept', tag: 'Mobile', desc: 'Patterns designed mobile-first.', image: 'https://picsum.photos/id/1060/800/600' },
+    ],
+    testimonialsTitle: 'What clients say',
+    testimonials: [
+      { name: 'Alex Johnson', role: 'Startup Founder', quote: 'Great partner to work with — creative and reliable.', avatar: 'https://randomuser.me/api/portraits/men/32.jpg' },
+      { name: 'Sophia Lee', role: 'Project Manager', quote: 'Delivered on time with excellent attention to detail.', avatar: 'https://randomuser.me/api/portraits/women/44.jpg' },
+      { name: 'Michael Brown', role: 'Designer', quote: 'Always brings fresh and modern ideas to the table.', avatar: 'https://randomuser.me/api/portraits/men/12.jpg' },
+    ],
+    ctaTitle: 'Ready to collaborate?',
+    ctaButton: 'Get in touch',
+    aboutBullets: ['Responsive layouts','Clean typography','Reusable components','Accessible patterns'],
+    home: {
+      reviewsShow: 'View Reviews',
+      reviewsHide: 'Hide Reviews'
+    },
+    aboutPage: {
+      title: 'About',
+      intro: 'Background, principles, and the way I work with teams.',
+      valuesTitle: 'Values',
+      values: [
+        { t: 'Clarity', d: 'Simple structure and clear outcomes.' },
+        { t: 'Speed', d: 'Iterate quickly with strong defaults.' },
+        { t: 'Care', d: 'Accessible and inclusive by default.' },
+      ],
+      timelineTitle: 'Experience Timeline',
+      timeline: [
+        { y: '2025', r: 'Lead Designer / Developer', d: 'Shipped multi‑lang portfolio systems and component libraries.' },
+        { y: '2023', r: 'Senior Frontend', d: 'Built accessible, themeable design systems with performance in focus.' },
+        { y: '2021', r: 'Product Designer', d: 'Prototyped and tested flows; handed off clean specs to devs.' },
+      ],
+      skillsTitle: 'Skills',
+      skills: ['React','Vite','Tailwind','Framer Motion','AOS','i18n','Accessibility','Design Systems'],
+      stats: [
+        { n: '6+', l: 'Years' },
+        { n: '40+', l: 'Projects' },
+        { n: '10+', l: 'Brands' },
+        { n: '2', l: 'Languages' },
+      ],
+      ctaTitle: 'Let’s collaborate',
+      ctaBody: 'Have a project in mind? I’d love to help.'
+    },
+    servicesPage: {
+      title: 'Services',
+      subtitle: 'Practical offerings to launch and grow your presence with speed and clarity.',
+      chips: ['Strategy','Design','Development','Brand'],
+      packagesTitle: 'Packages',
+      packages: [
+        { t: 'Starter', p: '$499', f: ['1 page','Basic brand','1 round of edits'] },
+        { t: 'Standard', p: '$1499', f: ['Multi-page','Brand kit','3 rounds of edits'] },
+        { t: 'Pro', p: '$2999', f: ['Custom system','Motion & a11y','Ongoing support'] },
+      ],
+      processTitle: 'Process',
+      processDesc: 'A focused phase to keep momentum and clarity.',
+      processSteps: ['Discover','Define','Design','Deliver']
+    },
+    projectsPage: {
+      title: 'Projects',
+      subtitle: 'A selection of recent work spanning web, identity, and product.',
+      filters: ['All','Web','Identity','Product'],
+      featuredLabel: 'Case Study',
+      featuredTitle: 'Commerce Redesign',
+      featuredBody: 'A modern storefront revamp that improved conversion and clarity across devices.',
+      featuredBullets: ['34% faster page loads','+22% checkout completion','Accessible, scalable UI system'],
+      featuredImage: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1600&auto=format&fit=crop',
+      techTitle: 'Tech & Results',
+      techCards: [
+        { h: 'Stack', b: 'React, Vite, Tailwind, Framer Motion, AOS, i18n' },
+        { h: 'Focus', b: 'Performance, accessibility, SEO, maintainability' },
+        { h: 'Outcomes', b: 'Measured improvements and business-relevant results' },
+      ],
+      calloutTitle: 'Want a similar outcome?',
+      calloutBody: 'Let’s adapt these patterns to your brand and audience.'
+    },
+    faqPage: {
+      title: 'FAQ',
+      subtitle: 'Answers about the template, tech, and usage.',
+      categories: ['General','Technical','Licensing'],
+      groups: {
+        general: [
+          { q: 'How customizable is this template?', a: 'All sections use tokens and Tailwind; swap text and images easily.' },
+          { q: 'Is it multilingual?', a: 'English and Arabic are built in via i18n with RTL/LTR direction handling.' },
+          { q: 'Is the design consistent?', a: 'A cohesive system of spacing, typography, and components keeps it balanced.' },
+        ],
+        technical: [
+          { q: 'Does it support dark mode?', a: 'Yes, it toggles with a theme switch and respects system preference.' },
+          { q: 'What stack is used?', a: 'React, Vite, Tailwind, Framer Motion, AOS, react-i18next, React Router.' },
+          { q: 'How about performance?', a: 'Vite + Tailwind JIT, image best practices, and minimal runtime overhead.' },
+        ],
+        licensing: [
+          { q: 'Can I use this commercially?', a: 'Yes—replace content and ship. Please read your marketplace license.' },
+          { q: 'Can I resell as-is?', a: 'Only as part of your custom service. Do not repackage the template.' },
+        ],
+      },
+      resourcesTitle: 'Resources',
+      resources: [
+        { t:'Documentation', d:'Setup and usage guides', i:'fa-book' },
+        { t:'Changelog', d:'What changed and why', i:'fa-clock-rotate-left' },
+        { t:'Design tokens', d:'Colors, type, spacings', i:'fa-droplet' },
+      ],
+      supportTitle: 'Still have questions?',
+      supportBody: 'Reach out and I’ll get back shortly.'
+    },
+  },
+  ar: {
+    heroTitle: 'اعرض أعمالك بمحفظة نظيفة ومرنة',
+    heroSubtitle: 'قالب صفحة واحدة حديث يتناسب مع أي تخصص.',
+    heroCta: 'عرض الأعمال',
+    heroImage: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop',
+    aboutImage: 'https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=900&auto=format&fit=crop',
+    aboutTitle: 'نبذة',
+    aboutBody: 'قدّم تعريفًا موجزًا عن نفسك وخبراتك والقيمة التي تقدمها. استبدل هذا النص ليتوافق مع قصتك.',
+    servicesTitle: 'ماذا أقدم',
+    services: [
+      { title: 'التصميم', desc: 'واجهات واضحة وسهلة الوصول وأنظمة بصرية متناسقة.' },
+      { title: 'التطوير', desc: 'مواقع وتطبيقات سريعة ومتجاوبة وسهلة الصيانة.' },
+      { title: 'الهوية البصرية', desc: 'هوية متماسكة وإرشادات عملية.' },
+      { title: 'الاستشارة', desc: 'توجيه عملي واستراتيجيات وأفضل الممارسات.' },
+    ],
+    infoTitle: 'مصمم ليتناسب مع أي معرض أعمال',
+    infoBody: 'بدّل النصوص والصور ليناسب المصممين والمطورين والمصورين والوكالات والمستقلين وغيرهم.',
+    projectsTitle: 'أعمال مختارة',
+    projects: [
+      { title: 'المشروع ألف', tag: 'تصميم', desc: 'واجهة نظيفة تركّز على التحويل.', image: 'https://picsum.photos/id/1015/800/600' },
+      { title: 'المشروع باء', tag: 'ويب', desc: 'موقع سلس ومتجاوب.', image: 'https://picsum.photos/id/1027/800/600' },
+      { title: 'نظام هوية', tag: 'هوية', desc: 'شعار وخطوط وألوان وإرشادات.', image: 'https://picsum.photos/id/1035/800/600' },
+      { title: 'تجربة متجر إلكتروني', tag: 'تطبيق ويب', desc: 'تصفح ودفع بسيطان.', image: 'https://picsum.photos/id/1041/800/600' },
+      { title: 'لوحة تحكم', tag: 'لوحة', desc: 'تصورات بيانات مفيدة.', image: 'https://picsum.photos/id/1050/800/600' },
+      { title: 'مفهوم موبايل', tag: 'موبايل', desc: 'أنماط مصممة للجوال أولاً.', image: 'https://picsum.photos/id/1060/800/600' },
+    ],
+    testimonialsTitle: 'آراء العملاء',
+    testimonials: [
+      { name: 'أحمد علي', role: 'مؤسس شركة ناشئة', quote: 'شريك رائع — مبدع وموثوق.', avatar: 'https://randomuser.me/api/portraits/men/32.jpg' },
+      { name: 'سارة محمد', role: 'مديرة مشروع', quote: 'التسليم كان في الموعد وبجودة عالية.', avatar: 'https://randomuser.me/api/portraits/women/44.jpg' },
+      { name: 'خالد حسن', role: 'مصمم', quote: 'دائمًا يقدم أفكارًا حديثة ومميزة.', avatar: 'https://randomuser.me/api/portraits/men/12.jpg' },
+    ],
+    ctaTitle: 'جاهز للتعاون؟',
+    ctaButton: 'تواصل الآن',
+    aboutBullets: ['تصاميم متجاوبة','طباعة نظيفة','مكونات قابلة لإعادة الاستخدام','أنماط متاحة'],
+    home: {
+      reviewsShow: 'عرض الآراء',
+      reviewsHide: 'إخفاء الآراء'
+    },
+    aboutPage: {
+      title: 'نبذة',
+      intro: 'الخلفية والمبادئ وطريقتي في العمل مع الفرق.',
+      valuesTitle: 'القيم',
+      values: [
+        { t: 'الوضوح', d: 'هيكل بسيط ونتائج واضحة.' },
+        { t: 'السرعة', d: 'تكرار سريع مع افتراضات قوية.' },
+        { t: 'العناية', d: 'إتاحة وشمولية بشكل افتراضي.' },
+      ],
+      timelineTitle: 'الخبرات',
+      timeline: [
+        { y: '2025', r: 'قائد التصميم / التطوير', d: 'إطلاق أنظمة محافظ متعددة اللغات ومكتبات مكونات.' },
+        { y: '2023', r: 'واجهة أمامية أول', d: 'بناء أنظمة تصميم قابلة للتهيئة مع تركيز على الأداء.' },
+        { y: '2021', r: 'مصمم منتجات', d: 'نمذجة واختبار التدفقات وتسليم مواصفات واضحة للمطورين.' },
+      ],
+      skillsTitle: 'المهارات',
+      skills: ['React','Vite','Tailwind','Framer Motion','AOS','i18n','إتاحة','أنظمة التصميم'],
+      stats: [
+        { n: '6+', l: 'سنوات' },
+        { n: '40+', l: 'مشروعًا' },
+        { n: '10+', l: 'علامات' },
+        { n: '2', l: 'لغتان' },
+      ],
+      ctaTitle: 'لنتعاون',
+      ctaBody: 'هل لديك مشروع؟ يسعدني المساعدة.'
+    },
+    servicesPage: {
+      title: 'الخدمات',
+      subtitle: 'عروض عملية لإطلاق حضورك ونموه بسرعة ووضوح.',
+      chips: ['الاستراتيجية','التصميم','التطوير','الهوية'],
+      packagesTitle: 'الباقات',
+      packages: [
+        { t: 'المبدئية', p: '$499', f: ['صفحة واحدة','هوية أساسية','جولة تعديلات واحدة'] },
+        { t: 'القياسية', p: '$1499', f: ['متعدد الصفحات','عدة هوية','3 جولات تعديلات'] },
+        { t: 'المحترفة', p: '$2999', f: ['نظام مخصص','حركة وإتاحة','دعم مستمر'] },
+      ],
+      processTitle: 'العملية',
+      processDesc: 'مراحل مركزة للحفاظ على الزخم والوضوح.',
+      processSteps: ['استكشاف','تعريف','تصميم','تسليم']
+    },
+    projectsPage: {
+      title: 'الأعمال',
+      subtitle: 'مجموعة من الأعمال الحديثة في الويب والهوية والمنتج.',
+      filters: ['الكل','ويب','هوية','منتج'],
+      featuredLabel: 'دراسة حالة',
+      featuredTitle: 'إعادة تصميم متجر',
+      featuredBody: 'تجربة متجر حديثة حسّنت التحويل والوضوح عبر الأجهزة.',
+      featuredBullets: ['أسرع 34% في التحميل','+22% إتمام الدفع','نظام واجهة قابل للتوسع'],
+      featuredImage: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1600&auto=format&fit=crop',
+      techTitle: 'التقنيات والنتائج',
+      techCards: [
+        { h: 'التقنيات', b: 'React وVite وTailwind وFramer Motion وAOS وi18n' },
+        { h: 'التركيز', b: 'الأداء والإتاحة وتحسين البحث وقابلية الصيانة' },
+        { h: 'النتائج', b: 'تحسينات قابلة للقياس ونتائج مهمة للأعمال' },
+      ],
+      calloutTitle: 'تريد نتيجة مشابهة؟',
+      calloutBody: 'لنكيّف هذه الأنماط مع علامتك وجمهورك.'
+    },
+    faqPage: {
+      title: 'الأسئلة الشائعة',
+      subtitle: 'إجابات حول القالب والتقنيات والاستخدام.',
+      categories: ['عام','تقني','الترخيص'],
+      groups: {
+        general: [
+          { q: 'ما مدى قابلية التخصيص؟', a: 'كل الأقسام تستخدم الرموز وTailwind؛ بدّل النصوص والصور بسهولة.' },
+          { q: 'هل هو متعدد اللغات؟', a: 'الإنجليزية والعربية مدمجتان مع دعم اتجاه RTL/LTR.' },
+          { q: 'هل التصميم متسق؟', a: 'نظام متماسك للمسافات والطباعة والمكونات يحافظ على التوازن.' },
+        ],
+        technical: [
+          { q: 'هل يدعم الوضع الداكن؟', a: 'نعم، مع مفتاح تبديل ويحترم تفضيل النظام.' },
+          { q: 'ما هي الحزمة التقنية؟', a: 'React وVite وTailwind وFramer Motion وAOS وreact-i18next وReact Router.' },
+          { q: 'كيف الأداء؟', a: 'Vite + Tailwind JIT وممارسات الصور الجيدة وأقل عبء وقت التشغيل.' },
+        ],
+        licensing: [
+          { q: 'هل يمكن استخدامه تجاريًا؟', a: 'نعم — استبدل المحتوى وانشر. راجع رخصة السوق لديك.' },
+          { q: 'هل يمكن إعادة بيعه كما هو؟', a: 'فقط ضمن خدمتك المخصصة. لا تعيد تغليف القالب.' },
+        ],
+      },
+      resourcesTitle: 'الموارد',
+      resources: [
+        { t:'التوثيق', d:'أدلة الإعداد والاستخدام', i:'fa-book' },
+        { t:'سجل التغييرات', d:'ما الذي تغير ولماذا', i:'fa-clock-rotate-left' },
+        { t:'رموز التصميم', d:'الألوان والخطوط والمسافات', i:'fa-droplet' },
+      ],
+      supportTitle: 'ما زالت لديك أسئلة؟',
+      supportBody: 'تواصل وسأعود إليك قريبًا.'
+    },
+  },
+}

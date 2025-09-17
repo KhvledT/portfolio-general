@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+:root {
+  /* Neutral Light */
+  --bg: #FFFFFF;
+  --bg-soft: #d1d1d1;
+  --text: #000000;
+  --primary: #000000; /* used for headings and primary bg */
+  --secondary: #FFFFFF; /* light surfaces */
+  --text-contrast: #FFFFFF; /* text on dark */
+  --muted: #6B6B6B;
+  --primary-text: #000000;
+  --border-color: #E0E0E0;
+}
+
+.dark :root,
+.dark {
+  /* Neutral Dark */
+  --bg: #121212;
+  --bg-soft: #1E1E1E;
+  --text: #FFFFFF;
+  --primary: #FFFFFF; /* primary text / button surface */
+  --secondary: #000000; /* dark surfaces */
+  --text-contrast: #000000; /* text on light */
+  --muted: #B0B0B0;
+  --primary-text: #FFFFFF;
+  --border-color: #2C2C2C;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Form controls */
+input, textarea, select {
+  outline: none;
+}
+input:focus, textarea:focus, select:focus {
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--text) 15%, transparent);
+  border-color: var(--text);
+}
+
+/* Contact form theme inversion */
+.contact-card {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+.dark .contact-card {
+  background-color: #FFFFFF;
+  color: #000000;
+}
+.contact-card h1,
+.contact-card h2,
+.contact-card h3,
+.contact-card p,
+.contact-card label {
+  color: #FFFFFF;
+}
+.dark .contact-card h1,
+.dark .contact-card h2,
+.dark .contact-card h3,
+.dark .contact-card p,
+.dark .contact-card label {
+  color: #000000;
+}
+.contact-control {
+  background-color: #000000;
+  color: #FFFFFF;
+  border: 1px solid rgba(255,255,255,0.25);
+}
+.dark .contact-control {
+  background-color: #FFFFFF;
+  color: #000000;
+  border: 1px solid rgba(0,0,0,0.2);
+}
+.contact-control::placeholder { color: rgba(255,255,255,0.6); }
+.dark .contact-control::placeholder { color: rgba(0,0,0,0.5); }
+
+.contact-btn {
+  background-color: transparent;
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+.contact-btn:hover { background-color: #FFFFFF; color: #000000; }
+.dark .contact-btn {
+  color: #000000;
+  border-color: #000000;
+}
+.dark .contact-btn:hover { background-color: #000000; color: #FFFFFF; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell,
+    Noto Sans, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+button {
+  cursor: pointer;
+}
